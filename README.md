@@ -1,3 +1,4 @@
 # React + Vite
 
-1- Use State Hook
+1- useState Hook
+2- useEffect Hook
