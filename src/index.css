@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.btn {
+  @apply rounded-lg px-4 py-2 border border-solid border-gray-800 hover:bg-gray-800 transition-all hover:border-white hover:text-white
+}
+
+.borderBox {
+  @apply flex items-center justify-center w-full flex-col gap-5 border border-gray-800 max-w-2xl mx-auto my-4 rounded-lg p-2
+}
