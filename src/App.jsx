@@ -1,4 +1,5 @@
 import UseCallBack from "./Built-in-Hooks/UseCallBack"
+import UseContext from "./Built-in-Hooks/UseContext"
 import UseEffect from "./Built-in-Hooks/UseEffect"
 import UseMemo from "./Built-in-Hooks/UseMemo"
 import UseRef from "./Built-in-Hooks/UseRef"
@@ -11,7 +12,8 @@ const App = () => {
       {/* <UseEffect/> */}
       {/* <UseRef/> */}
       {/* <UseMemo/> */}
-      <UseCallBack/>
+      {/* <UseCallBack/> */}
+      <UseContext/>
     </>
   )
 }
