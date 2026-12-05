@@ -2,3 +2,5 @@
 
 1- useState Hook
 2- useEffect Hook
+3- useRef Hook
+4- useMemo Hook

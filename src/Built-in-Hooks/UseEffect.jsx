@@ -29,7 +29,7 @@ const UseEffect = () => {
   return (
     <>
       <div className="flex items-center justify-center min-h-screen flex-col gap-5">
-        <h1 className="text-6xl font-bold text-black">
+        <h1 className="title">
           I've Rendered {count} Times!
         </h1>
         <button className="btn" onClick={() => setCount((count) => count + 1)}>

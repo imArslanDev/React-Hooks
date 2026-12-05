@@ -1,4 +1,5 @@
 import UseEffect from "./Built-in-Hooks/UseEffect"
+import UseMemo from "./Built-in-Hooks/UseMemo"
 import UseRef from "./Built-in-Hooks/UseRef"
 import UseState from "./Built-in-Hooks/UseState"
 
@@ -7,7 +8,8 @@ const App = () => {
     <>
       {/* <UseState/> */}
       {/* <UseEffect/> */}
-      <UseRef/>
+      {/* <UseRef/> */}
+      <UseMemo/>
     </>
   )
 }

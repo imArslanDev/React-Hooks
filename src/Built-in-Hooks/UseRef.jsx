@@ -15,7 +15,7 @@ const UseRef = () => {
   const count = useRef(0);
 
   useEffect(() => {
-    count.current = count.current + 1;
+    count.current += 1;
   });
 
   // Example 2: Accessing DOM Element using useRef
@@ -44,7 +44,7 @@ const UseRef = () => {
         <div className="flex flex-col gap-5 relative items-center justify-center max-w-lg w-full border-2 border-black rounded-md p-2"> 
           <span className="badge">Example: 2</span>
           <div className="flex items-center justify-center gap-5">
-            <input type="text" ref={inputElem} className="border border-black rounded-sm p-1" /> 
+            <input type="text" ref={inputElem} className="input" /> 
             <button onClick={btnClickHandler} className="btn">Click Here</button>
           </div>
         </div>

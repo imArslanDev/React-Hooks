@@ -11,3 +11,11 @@
 .badge {
   @apply rounded-sm py-0.5 px-1 text-xs bg-black text-white absolute left-1 top-1
 }
+
+.input {
+  @apply border border-black rounded-sm p-2 text-sm font-medium
+}
+
+.title {
+  @apply text-4xl font-bold text-black
+}
