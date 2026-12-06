@@ -6,3 +6,4 @@
 4- useMemo Hook
 5- useCallBack Hook
 6- useContext Hook
+7- useReducer Hook
