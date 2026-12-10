@@ -1,4 +1,4 @@
-# React Hooks — Practical Examples
+# React Hooks - Practical Examples
 
 A focused collection of isolated examples demonstrating React's built-in hooks, Context API state sharing, and custom hook composition, built with **React** and **Vite**.
 
