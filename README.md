@@ -1,29 +1,54 @@
-# React Hooks - Practical Examples
+# React Hooks — Practical Examples
 
-Focused, isolated examples demonstrating core React hooks, rendering behavior, and custom hook composition built with React and Vite.
+A focused collection of isolated examples demonstrating React's built-in hooks, Context API state sharing, and custom hook composition, built with **React** and **Vite**.
 
-## Modules
+## Topics Covered
 
-1. **`useState`** — Local state updates, functional updaters, and batching behavior
-2. **`useEffect`** — Side effects, cleanup functions, and dependency synchronization
-3. **`useRef`** — Persisting mutable values across renders and accessing DOM nodes
-4. **`useMemo`** — Avoiding redundant expensive computations between renders
-5. **`useCallback`** — Stabilizing function references passed to memoized children
-6. **`useContext`** — Scoped state sharing across nested component trees
-7. **`useReducer`** — Action-driven state transitions for multi-field or complex state
-8. **`useLayoutEffect`** — Pre-paint DOM measurements and synchronous layout adjustments
-9. **Custom Hooks** — Extracting and reusing stateful logic across components
+### Built-in Hooks (`src/Built-in-Hooks/`)
+1. **`useState`** (`UseState.jsx`) — Local component state management and updates
+2. **`useEffect`** (`UseEffect.jsx`) — Side effects, cleanup functions, and dependency synchronization
+3. **`useRef`** (`UseRef.jsx`) — Persisting mutable values across renders and direct DOM access
+4. **`useMemo`** (`UseMemo.jsx`) — Memoizing expensive computed values between renders
+5. **`useCallback`** (`UseCallBack.jsx`) — Stabilizing function references across re-renders
+6. **`useContext`** (`UseContext.jsx`) — Consuming shared state via `AppContext.jsx` without prop drilling
+7. **`useReducer`** (`UseReducer.jsx`) — Predictable action-based state transitions for complex state logic
+8. **`useLayoutEffect`** (`UseLayoutEffectHook.jsx`) — Synchronous DOM measurements and mutations before browser paint
+
+### Custom Hooks (`src/Custom-Hooks/`)
+9. **`useLocalStorage`** (`useLocalStorage.jsx`) — Syncing React state with browser `localStorage`
 
 ## Key Focus Areas
 
-- Dependency management and avoiding stale state or infinite effect loops
-- Distinguishing when memoization helps vs. adds overhead
-- Separating UI rendering from reusable stateful logic
+- Managing dependency arrays and avoiding stale state or redundant effects
+- Understanding when `useMemo` and `useCallback` prevent unnecessary work
+- Separating reusable stateful logic into custom hooks and shared context providers
 
-## Repository Layout
+## Repository Structure
 
 ```text
-src/
-├── Built-In-Hooks/ # React Proivded Built in Hooks
-├── Custom-Hooks/   # Custom hook implementations
-└── App.jsx         # Uncomment the code you want to understand & run the project 
+React-Hooks/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── Built-in-Hooks/
+│   │   ├── UseCallBack.jsx
+│   │   ├── UseContext.jsx
+│   │   ├── UseEffect.jsx
+│   │   ├── UseLayoutEffectHook.jsx
+│   │   ├── UseMemo.jsx
+│   │   ├── UseReducer.jsx
+│   │   ├── UseRef.jsx
+│   │   └── UseState.jsx
+│   ├── Components/
+│   ├── Context/
+│   │   └── AppContext.jsx
+│   ├── Custom-Hooks/
+│   │   └── useLocalStorage.jsx
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── eslint.config.js
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
